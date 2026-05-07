@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+slack-bolt
+google-genai
+google-auth
+google-api-python-client
+gspread
+python-dotenv
